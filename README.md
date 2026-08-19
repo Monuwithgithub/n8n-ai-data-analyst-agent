@@ -5,10 +5,10 @@ An autonomous AI Data Analyst Agent created using **n8n Cloud**. The agent conne
 ## 📁 Workflow Architecture & Output Demo
 
 ### n8n Canvas Architecture
-![Workflow Canvas](./architecture.png)
+![Workflow Canvas](./architecture.png.png)
 
 ### Automated Email Output (Gmail)
-![Email Analysis Output](./email-output.png)
+![Email Analysis Output](./email-output.png.png)
 
 ## 🌟 Key Capabilities
 - **Autonomous Tool Execution:** Decides when to read from Google Sheets vs. sending emails based on user prompts.
